@@ -14,6 +14,15 @@ same terms.
 * Do not rename or move a published blueprint: it breaks re-import for its users.
 * Try changes in a real Home Assistant before opening a pull request.
 * Add new blueprints to the table in the top-level README.
+* Add sample inputs in `.github/test-inputs/<folder>.yaml`.
+
+CI checks all of this and validates each blueprint, filled with its sample inputs, with Home
+Assistant's own code. To run it locally:
+
+```
+docker build -t ha-check .github
+docker run --rm -v "$PWD:/repo:ro" ha-check python /repo/.github/scripts/check.py
+```
 
 ## AI use policy
 

@@ -1,0 +1,9 @@
+# Sample inputs for the check; inputs with a default may be left out
+rules:
+  - calendar: calendar.example
+    match: sport
+    text: Bag
+actions:
+  - action: persistent_notification.create
+    data:
+      message: "{{ message }}"

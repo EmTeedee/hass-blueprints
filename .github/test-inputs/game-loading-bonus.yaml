@@ -1,0 +1,11 @@
+# Sample inputs for the check; inputs with a default may be left out
+accounts: [child@example.com]
+allowed_now: binary_sensor.example_windows_allowed_now
+sunday: number.example_sunday_limit
+monday: number.example_monday_limit
+tuesday: number.example_tuesday_limit
+wednesday: number.example_wednesday_limit
+thursday: number.example_thursday_limit
+friday: number.example_friday_limit
+saturday: number.example_saturday_limit
+state_helper: input_text.example_bonus_state
